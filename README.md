@@ -1,5 +1,3 @@
-# 📊 Sales Dashboard — FY 2023
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:10b981&height=200&section=header&text=Sales%20Dashboard&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=FY%202023%20%7C%20Business%20Analytics&descSize=17&descAlignY=60" width="100%"/>
