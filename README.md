@@ -19,8 +19,6 @@
 
 </div>
 
----
-
 ## 🧩 Project Overview
 
 This project visualizes **FY 2023 sales performance** using multiple business perspectives, including monthly revenue, category-wise sales, regional performance, and weekly return rates.
