@@ -27,8 +27,6 @@ The objective is to transform raw sales data into meaningful visual insights thr
 
 It helps understand business performance, identify revenue trends, compare product categories, and evaluate operational efficiency.
 
----
-
 ## 🎯 Project Objectives
 
 - Analyze monthly revenue trends.
