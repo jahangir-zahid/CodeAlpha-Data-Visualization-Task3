@@ -35,8 +35,6 @@ It helps understand business performance, identify revenue trends, compare produ
 - Monitor weekly return rate patterns.
 - Present business insights through data visualization.
 
----
-
 ## 🛠️ Tools & Technologies
 
 | Technology | Purpose |
