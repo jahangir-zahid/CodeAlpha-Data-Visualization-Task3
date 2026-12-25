@@ -187,8 +187,6 @@ By combining Python, Pandas, Matplotlib, and Seaborn, this project provides a cl
 
 It highlights the importance of data analytics in understanding business performance and supporting informed decision-making.
 
----
-
 ##  Developer
 
 <div align="center">
