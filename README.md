@@ -44,8 +44,6 @@ It helps understand business performance, identify revenue trends, compare produ
 | Matplotlib | Data visualization |
 | Seaborn | Enhanced statistical visualization |
 
----
-
 ## 📈 Dashboard Visualizations
 
 The dashboard consists of four key visualizations:
