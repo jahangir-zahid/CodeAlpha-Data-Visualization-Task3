@@ -156,8 +156,6 @@ pip install pandas matplotlib seaborn
 python sales_dashboard.py
 ```
 
----
-
 ## 📦 Requirements
 
 ```text
