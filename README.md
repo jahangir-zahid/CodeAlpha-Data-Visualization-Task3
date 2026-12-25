@@ -175,8 +175,6 @@ Through this project, I gained practical experience in:
 - Identifying trends and patterns in sales data.
 - Communicating business insights through visual dashboards.
 
----
-
 ## 🏁 Conclusion
 
 The FY 2023 Sales Dashboard demonstrates how data visualization can transform sales records into meaningful business insights.
