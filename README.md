@@ -80,8 +80,6 @@ The dashboard consists of four key visualizations:
 - Identifies improvements in return rates.
 - Provides insight into operational efficiency.
 
----
-
 ## 💡 Key Business Insights
 
 <details>
