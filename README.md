@@ -106,8 +106,6 @@ The dashboard consists of four key visualizations:
 - **Product Contribution:** Electronics accounted for 38% of total category sales.
 - **Operational Improvement:** Return rates decreased from 8.1% to 3.1%.
 
----
-
 ## 📂 Project Structure
 
 ```text
