@@ -124,8 +124,6 @@ Sales-Dashboard-FY2023/
 └── requirements.txt
 ```
 
----
-
 ## 🚀 How to Run
 
 ### 1. Clone the Repository
