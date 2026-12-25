@@ -166,8 +166,6 @@ matplotlib
 seaborn
 ```
 
----
-
 ## 📚 What I Learned
 
 Through this project, I gained practical experience in:
