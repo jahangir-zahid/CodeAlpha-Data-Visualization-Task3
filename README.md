@@ -195,7 +195,6 @@ Building projects, exploring data, and transforming information into meaningful 
 
 </div>
 
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:059669,100:064e3b&height=110&section=footer" width="100%"/>
